@@ -1,0 +1,2 @@
+# SQL Tables (RawData, Digests)
+
