@@ -1,1 +1,13 @@
 # Dependencies (sqlalchemy, praw, openai, etc.)
+langchain
+langchain-openai
+langchain-core
+langchain-community
+langchain-groq
+langchainhub
+langchain-ollama
+langserve
+langchain-tavily
+langchain_experimental
+langgraph
+bs4
